@@ -2,7 +2,7 @@
   "version": 1,
   "chess": {
     "username": "peretoka73",
-    "updatedAt": "2026-11-30T08:22:01.786276+00:00",
+    "updatedAt": "2026-12-01T02:02:58.566073+00:00",
     "stats": {
       "chess_rapid": {
         "last": {
@@ -148,11 +148,18 @@
     ]
   },
   "garmin": {
-    "updatedAt": "2026-11-30T08:22:06.560907+00:00",
-    "month": "2026-11",
-    "monthRuns": 13,
-    "monthDistanceKm": 93.52,
+    "updatedAt": "2026-12-01T02:03:04.411216+00:00",
+    "month": "2026-12",
+    "monthRuns": 0,
+    "monthDistanceKm": 0,
     "recentRuns": [
+      {
+        "date": "2026-11-30",
+        "distanceKm": 8.42,
+        "durationSeconds": 2773,
+        "paceSecondsPerKm": 329,
+        "garminActivityId": 25244302900
+      },
       {
         "date": "2026-11-29",
         "distanceKm": 3.997,
@@ -355,16 +362,16 @@
         "durationSeconds": 1143,
         "paceSecondsPerKm": 228,
         "garminActivityId": 24751907024
-      },
-      {
-        "date": "2026-10-17",
-        "distanceKm": 3.003,
-        "durationSeconds": 985,
-        "paceSecondsPerKm": 328,
-        "garminActivityId": 24751752262
       }
     ],
     "runs": [
+      {
+        "date": "2026-11-30",
+        "distanceKm": 8.42,
+        "durationSeconds": 2773,
+        "paceSecondsPerKm": 329,
+        "garminActivityId": 25244302900
+      },
       {
         "date": "2026-11-29",
         "distanceKm": 3.997,
@@ -5884,7 +5891,7 @@
     ],
     "historyComplete": true,
     "historyStart": "2023-10-02",
-    "totalRuns": 788,
-    "totalDistanceKm": 4476.96
+    "totalRuns": 789,
+    "totalDistanceKm": 4485.38
   }
 }
