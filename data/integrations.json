@@ -2,7 +2,7 @@
   "version": 1,
   "chess": {
     "username": "peretoka73",
-    "updatedAt": "2026-12-10T22:42:56.695579+00:00",
+    "updatedAt": "2026-12-11T15:05:59.546154+00:00",
     "stats": {
       "chess_rapid": {
         "last": {
@@ -148,7 +148,7 @@
     ]
   },
   "garmin": {
-    "updatedAt": "2026-12-10T22:43:00.780904+00:00",
+    "updatedAt": "2026-12-11T15:06:03.376396+00:00",
     "month": "2026-12",
     "monthRuns": 5,
     "monthDistanceKm": 36.67,
